@@ -20,4 +20,3 @@ Asiakas toivoo, että suunnittelisit & kehittäisit pelistä toimivan prototyypi
 * Core-loop
 * Prototyyppi -buildi pelistä
   * Esitellään noin puolessa välissä projektikehitystä
-* Vertical Slice -buildi pelistä
