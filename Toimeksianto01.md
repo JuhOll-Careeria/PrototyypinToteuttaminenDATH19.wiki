@@ -1,6 +1,6 @@
 # Kasuaali Peli
 
-Suosittu ryhmänkoko: 1-2
+Suosittu ryhmänkoko: 2
 
 ## Asiakkaan kuvaus tarpeista
 
