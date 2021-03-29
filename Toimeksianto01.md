@@ -6,7 +6,7 @@ Suosittu ryhmänkoko: 2
 
 Asiakkaalla on tarve casual-mobiilipelille. Asiakas on tunnettu mobiilipelien julkaisija ja haluaa julkaista mahdollisimman nopeasti uuden pelin markkinoille. Asiakas on ottanut yhteyttä, sillä on aiemmin kuullut kehittämistäsi peleistä ja on tarjoutunut julkaisemaan pelin & auttamaan markkinoinnissa! 
 
-Asiakas toivoo, että suunnittelisit & kehittäisit pelistä toimivan prototyypin mahdollisimman pian, sekä toimivan vertical slice -version prototyypin jälkeen, jotta voisi aloittaa markkinoinnin mahdollisimman nopeasti.
+Asiakas toivoo, että suunnittelisit & kehittäisit pelistä toimivan prototyypin mahdollisimman pian, jotta voisi aloittaa markkinoinnin mahdollisimman nopeasti.
 
 ## Asiakkaan Vaatimukset
 
