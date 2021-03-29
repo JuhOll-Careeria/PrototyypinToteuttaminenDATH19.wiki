@@ -20,6 +20,4 @@ Pelaaja pelaa jollain eläimellä, jonka voi halutessaan valita itse! Pelissä v
 * High Concept Document
 * Core-loop
 * Luokkakaavio
-* Prototyyppi -buildi pelistä
-  * Esitellään noin puolessa välissä projektikehitystä
-* Vertical Slice -buildi pelistä
+* Prototyyppi pelistä!
