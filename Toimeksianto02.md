@@ -1,6 +1,6 @@
 # Last Underground Legends (L.U.L)
 
-Suosittu ryhmänkoko: 2-4
+Suosittu ryhmänkoko: 3-4
 
 ## Asiakkaan kuvaus tarpeista
 
