@@ -21,5 +21,6 @@ Asiakas on tilannut yritykseltäsi apua pelin suunnittelussa ja kehittämisessä
 * High Concept Document
 * Core-loop
 * Luokkakaavio
+* Relaatiotietokanta jollain tavalla yhdistetty
 * Prototyyppi -buildi pelistä
   * Esitellään noin puolessa välissä projektikehitystä
