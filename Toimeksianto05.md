@@ -12,8 +12,7 @@ Asiakas on tilannut teiltä pelin! Asiakkaalla ei ole mitään tiettyä toivetta
 
 * PC - 2D tai 3D peli
 * Pelimekaniikat ja toiminnot peli-idean perusteella
-* Analytiikka
+* Analytiikka - Analytiikka Suunnitelma
 * High Concept Document
 * Core-loop
-* Luokkakaavio
 * Prototyyppi pelistä!
