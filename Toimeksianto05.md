@@ -14,5 +14,7 @@ Asiakas on tilannut teiltä pelin! Asiakkaalla ei ole mitään tiettyä toivetta
 * Pelimekaniikat ja toiminnot peli-idean perusteella
 * Analytiikka - Analytiikka Suunnitelma
 * High Concept Document
+* Luokkakaavio
+* Relaatiotietokanta jollain tavalla yhdistetty
 * Core-loop
 * Prototyyppi pelistä!
