@@ -26,5 +26,6 @@ Useat eri sivilisaatiot ovat nousseet maan alta samaan aikaan, jolloin tilanne k
 * High Concept Document
 * Core-loop
 * Luokkakaavio
+* Relaatiotietokanta jollain tavalla yhdistetty
 * Prototyyppi -buildi pelistä
   * Esitellään noin puolessa välissä projektikehitystä
