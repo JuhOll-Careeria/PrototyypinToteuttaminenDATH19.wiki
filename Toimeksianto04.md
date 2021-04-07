@@ -20,4 +20,5 @@ Pelaaja pelaa jollain eläimellä, jonka voi halutessaan valita itse! Pelissä v
 * High Concept Document
 * Core-loop
 * Luokkakaavio
+* Relaatiotietokanta jollain tavalla yhdistetty
 * Prototyyppi pelistä!
